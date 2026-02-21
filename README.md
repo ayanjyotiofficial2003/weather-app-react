@@ -1,7 +1,5 @@
 # **WEATHER REACT PROJECT**
 
-by: [**Joshua Barcial Limpiado (JBL)**](https://github.com/d3vLimpiado)
-
 Tech used:
 - ReactJS (ViteJS)
 - Typescript
